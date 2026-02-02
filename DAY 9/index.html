@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copia JacoboG</title>
+</head>
+<link rel="stylesheet" href="figma.css">
+<body>
+    <header>
+        <nav>
+            <div>writings.dev</div>
+            <div>
+                <a href="#categories">categories</a>
+                <a href="#articles">articles</a>
+                <a href="#about">about</a>
+            </div>
+        </nav>
+
+        <div>
+            <img src="/images/logo.png" alt="Pluma y tintero" width="150">
+            <h1>Writings for Developers</h1>
+            <p>Curated collection of articles for busy developers</p>
+            <hr>
+        </div>
+
+
+
+        <div>
+            <img src="/images/nav.jpeg" alt="cuadro 3x3 y 3x3 rayas">
+            <button>JavaScript</button>
+            <button>DevOps</button>
+            <button>Cloud</button>
+            <button>Terraform</button>
+            <button>Architecture</button>
+            <button>Scalability</button>
+            <button><span class="opacity">Explainers</span></button>
+        </div>
+    </header>
+
+    <main>
+        <article>
+            <img src="/images/article-one-image.png" alt="Ilustración tecnológica">
+            <h2>Build continuous integration pipelines with GitHub Actions</h2>
+            <p>GitHub actions provide a really powerful way to integrate continuous integration and delivery into your applications.</p>
+            <footer>
+                <time datetime="06-24-2022">June 24, 2022</time>
+                <span>•</span>
+                <span>DevOps</span>
+           </footer>
+        </article>
+
+        <article>
+            <img src="/images/article-two-image.png" alt="Desarrollo">
+            <h2>Python for the Absolute beginners</h2>
+            <p>Python is the most popular programming language out there and it is used for so many different industries.</p>
+            <footer>
+               <time datetime="06-24-2022">June 24, 2022</time>
+                <span>•</span>
+                <span>DevOps</span>
+            </footer>
+        </article>
+
+        <article>
+            <img src="/images/article-three-image.png" alt="Nube">
+            <h2>Docker from Zero to Hero</h2>
+            <p>Learn what is Docker and  how Docker is used in the whole software development process.</p>
+            <footer>
+                <time datetime="06-24-2022">June 24, 2022</time>
+                <span>•</span>
+                <span>DevOps</span>
+            </footer>
+        </article>
+
+        <article>
+            <img src="/images/article-four-image.png" alt="Código">
+            <h2>Build continuous integration pipelines with GitHub Actions</h2>
+            <p>GitHub actions provide a really powerful way to integrate continuous integration and delivery into your applications.</p>
+            <footer>
+             <time datetime="06-24-2022">June 24, 2022</time>
+                <span>•</span>
+                <span>DevOps</span>
+            </footer>
+        </article>
+
+        <article>
+            <img src="/images/article-five-image.png" alt="Arquitectura">
+            <h2>Build continuous integration pipelines with GitHub Actions</h2>
+            <p>GitHub actions provide a really powerful way to integrate continuous integration and delivery into your applications.</p>
+            <footer>
+             <time datetime="06-24-2022">June 24, 2022</time>
+                <span>•</span>
+                <span>DevOps</span>
+            </footer>
+        </article>
+
+        <article>
+            <img src="/images/article-six-image.png" alt="DevOps">
+            <h2>Build continuous integration pipelines with GitHub Actions</h2>
+            <p>GitHub actions provide a really powerful way to integrate continuous integration and delivery into your applications.</p>
+            <footer>
+             <time datetime="06-24-2022">June 24, 2022</time>
+                <span>•</span>
+                <span>DevOps</span>
+            </footer>
+        </article>
+
+        <article>
+            <img src="/images/article-seven-image.png" alt="Atardecer">
+            <h2>Build continuous integration pipelines with GitHub Actions</h2>
+            <p>GitHub actions provide a really powerful way to integrate continuous integration and delivery into your applications.</p>
+            <footer>
+             <time datetime="06-24-2022">June 24, 2022</time>
+                <span>•</span>
+                <span>DevOps</span>
+            </footer>
+        </article>
+
+        <article>
+            <img src="/images/aricle-eight-image.png" alt="Integración">
+            <h2>Build continuous integration pipelines with GitHub Actions</h2>
+            <p>GitHub actions provide a really powerful way to integrate continuous integration and delivery into your applications.</p>
+            <footer>
+              <time datetime="06-24-2022">June 24, 2022</time>
+                <span>•</span>
+                <span>DevOps</span>
+            </footer>
+        </article>
+
+        <article>
+            <img src="/images/article-nine-image.png" alt="Bosque">
+            <h2>Build continuous integration pipelines with GitHub Actions</h2>
+            <p>GitHub actions provide a really powerful way to integrate continuous integration and delivery into your applications.</p>
+            <footer>
+              <time datetime="06-24-2022">June 24, 2022</time> 
+                <span>•</span>
+                <span>DevOps</span>
+            </footer>
+        </article>
+    </main>
+
+    <div class="pagination">
+        <span>Previous</span>
+        <span>1</span>
+        <span class="active">2</span>
+        <span>3</span>
+        <span>4</span>
+        <span>5</span>
+        <span>Next</span>
+    </div>
+
+    <div>
+    <section class="form-section">
+    <h2><i>Create your article here</i></h2>
+    <form id="article-form" novalidate>
+      <div class="form-group">
+        <label for="image-url">Image URL</label>
+        <input type="text" id="image-url" placeholder="Enter a image URL" required/>
+        <div id="error-image-url" class="error"></div>
+      </div>
+      
+
+      <div class="form-group">
+        <label for="title">Title</label>
+        <input type="text" id="title" placeholder="Enter article title" required>
+        <div id="error-title" class="error"></div>
+      </div>
+
+      
+      <div class="form-group">
+        <label for="description">Description</label>
+        <textarea id="description" placeholder="Enter article description"></textarea>
+        <div id="error-description" class="error"></div>
+      </div>
+
+
+      <div class="form-group">
+        <label for="date">Date</label>
+        <input type="date" id="date" required>
+        <div id="error-date" class="error"></div>
+      </div>
+
+
+      <div class="form-group">
+        <label for="area">Area</label>
+        <input type="text" id="area" placeholder="ej. DevOps, Cloud, Architecture" required>
+        <div id="error-area" class="error"></div>
+      </div>
+
+
+      <div class="form-buttons">
+        <button type="button" id="create-button">Create Article</button>
+        <button type="button" id="reset-button">Reset</button>
+      </div>
+    </form>
+</div>
+  </section>
+
+
+    <footer>
+        <div>
+            <span class="final-text">writings.dev</span>
+            <a href="#">by @kamrify</a>
+        </div>
+        <div>
+            <a href="#">Follow @writingsdev</a>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+

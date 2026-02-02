@@ -1,0 +1,41 @@
+.mi-div {
+    background-color: rgb(94, 94, 236);
+    padding: 20px;
+    margin: 40px;
+    border: 2px solid black;
+}
+
+.luna-gil{
+    width: 200px;
+    height: 200px;
+    border-radius: 50px;
+    object-fit: cover;
+}
+
+.perfil{
+    width: 300px;
+    background-color: aliceblue;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 50px auto;
+    text-align: center;
+    
+}
+
+.perfil img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border: 3px solid rgb(200, 192, 192);
+}
+
+.perfil h2 {
+    margin: 10px 0 5px;
+    font-size: 24px;
+}
+
+.perfil p {
+margin: 0;
+font-size: 16px;
+color: rgb(159, 90, 223);
+}

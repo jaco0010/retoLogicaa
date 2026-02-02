@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles del Celular</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .product-details {
+            display: flex;
+            gap: 20px;
+        }
+
+        .product-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .product-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+
+        .details-content {
+            flex: 2;
+        }
+
+        .details-content h2 {
+            color: #007bff;
+            margin-top: 0;
+        }
+
+        .details-content p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .details-content h3 {
+            color: #555;
+            margin-top: 20px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+        }
+
+        .details-content ul {
+            list-style: disc;
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        .details-content li {
+            margin-bottom: 5px;
+            color: #666;
+        }
+
+        .price {
+            font-size: 1.5em;
+            color: #28a745;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .buy-button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.3s ease;
+        }
+
+        .buy-button:hover {
+            background-color: #0056b3;
+        }
+
+        .back-button {
+            display: block;
+            margin-top: 20px;
+            color: #007bff;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .back-button:hover {
+            color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Detalles del Celular - Modelo Dulce A</h1>
+        <div class="product-details">
+            <div class="product-image">
+        <img src="data:image/jpeg;base64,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" alt="Iphone">
+            </div>
+            <div class="details-content">
+                <h2>Smartphone Modelo Dulce A - Descripción Detallada</h2>
+                <p>
+                    Sumérgete en la experiencia de vanguardia con el Smartphone Modelo
+```html
+ Dulce A. Diseñado para cautivar tus sentidos, este dispositivo combina un rendimiento excepcional con una estética elegante y moderna. Su pantalla AMOLED de 6.7 pulgadas ofrece colores vibrantes y negros profundos, ideal para disfrutar de tus videos, juegos y redes sociales con una claridad impresionante.
+                </p>
+                <p>
+                    Equipado con un potente procesador de última generación y [Especificar cantidad] GB de RAM, el Modelo Dulce A garantiza una multitarea fluida y un rendimiento ágil incluso en las aplicaciones más exigentes. Captura momentos inolvidables con su sistema de cámara triple de [Especificar megapíxeles de la cámara principal], que incluye un sensor principal de alta resolución, un lente ultra gran angular para paisajes expansivos y un lente macro para los detalles más pequeños.
+                </p>
+                <h3>Especificaciones Técnicas</h3>
+                <ul>
+                    <li><strong>Pantalla:</strong> AMOLED de 6.7 pulgadas, resolución [Especificar resolución]</li>
+                    <li><strong>Procesador:</strong> [Especificar modelo del procesador]</li>
+                    <li><strong>RAM:</strong> [Especificar cantidad] GB</li>
+                    <li><strong>Almacenamiento:</strong> [Especificar cantidad] GB (expandible con microSD)</li>
+                    <li><strong>Cámara Trasera:</strong> [Especificar megapíxeles y lentes]</li>
+                    <li><strong>Cámara Frontal:</strong> [Especificar megapíxeles]</li>
+                    <li><strong>Batería:</strong> [Especificar capacidad] mAh con carga rápida</li>
+                    <li><strong>Sistema Operativo:</strong> [Especificar sistema operativo]</li>
+                    <li><strong>Conectividad:</strong> 5G, Wi-Fi, Bluetooth 5.2, NFC</li>
+                    <li><strong>Sensores:</strong> Huella dactilar en pantalla, acelerómetro, giroscopio, etc.</li>
+                </ul>
+                <h3 style="margin-top: 10px;">Otras Características</h3>
+                <p>
+                    El Modelo Dulce A también cuenta con altavoces estéreo para una experiencia de audio inmersiva, resistencia al agua y al polvo con certificación [Especificar certificación], y una interfaz de usuario intuitiva y personalizable.
+                </p>
+                <p class="price">$499.99</p>
+                <button class="buy-button">Comprar Ahora</button>
+            </div>
+        </div>
+        <a href="index.html" class="back-button">Volver a la Tienda</a>
+    </div>
+</body>
+</html>

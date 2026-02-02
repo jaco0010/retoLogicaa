@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venta de Celulares - </title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            background-color: #f0f8ff; /* Alice Blue */
+            color: #555; /* Dim Gray */
+        }
+
+        header {
+            background-color: #e0ffff; /* Light Cyan */
+            color: #1c3a3b; /* Cadet Blue */
+            padding: 2em 0;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #8fbc8f; /* Dark Sea Green */
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #6b8e23; /* Olive Drab */
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fffafa; /* Snow */
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .product-card {
+            background-color: #f5f5dc; /* Beige */
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+        }
+
+        .product-card img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+
+        .product-card h3 {
+            color: #696969; /* Dim Gray */
+            margin-top: 0;
+        }
+
+        .product-card p {
+            color: #778899; /* Light Slate Gray */
+            margin-bottom: 10px;
+        }
+
+        .product-card .price {
+            color: #2e8b57; /* Sea Green */
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+
+        .product-card button {
+            background-color: #afeeee; /* Pale Turquoise */
+            color: #008080; /* Teal */
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .product-card button:hover {
+            background-color: #7fffd4; /* Aquamarine */
+        }
+
+        .featured-section {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #faebd7; /* Antique White */
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .featured-section h2 {
+            color: #8b4513; /* Saddle Brown */
+        }
+
+        footer {
+            text-align: center;
+            padding: 1em 0;
+            background-color: #e6e6fa; /* Lavender */
+            color: #483d8b; /* Dark Slate Blue */
+            margin-top: 30px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Tu Tienda de Celulares</h1>
+        <nav>
+            <ul>
+                <li><a href="#novedades">Novedades</a></li>
+                <li><a href="#destacados">Destacados</a></li>
+                <li><a href="#ofertas">Ofertas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section id="novedades">
+            <h2>Nuevos Lanzamientos</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="data:image/jpeg;base64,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" alt="Iphone xr">
+                    <h3>Iphone xr</h3>
+                    <p>Nueva edicion</p>
+                    <p class="price">$350</p>
+                    <a href="modelo-detalles.html" class="ver-detalles-button">Ver Detalles</a>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/150/f08080/FFFFFF?Text=Celular+2" alt="Celular 2">
+                    <h3>Nueva edicion</h3>
+                    <p>Batería de larga duración, diseño elegante.</p>
+                    <p class="price">$599.50</p>
+                    <button>Ver Detalles</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/150/98fb98/FFFFFF?Text=Celular+3" alt="Celular 3">
+                    <h3>Móvil Suave Pro</h3>
+                    <p>Nueva edicion</p>
+                    <p class="price">$699.00</p>
+                    <button>Ver Detalles</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/150/dda0dd/FFFFFF?Text=Celular+4" alt="Celular 4">
+                    <h3>Nueva edicion</h3>
+                    <p>Conectividad 5G, carga rápida.</p>
+                    <p class="price">$749.75</p>
+                    <button>Ver Detalles</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="destacados" class="featured-section">
+            <h2>Nuestros Celulares Más Destacados</h2>
+            <p>Descubre los favoritos de nuestros clientes.</p>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/150/e6e6fa/FFFFFF?Text=Destacado+1" alt="Destacado 1">
+                    <h3>Estrella Pastel Max</h3>
+                    <p>El más vendido, con características premium.</p>
+                    <p class="price">$899.99</p>
+                    <button>Ver Detalles</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/150/b0e0e6/FFFFFF?Text=Destacado+2" alt="Destacado 2">
+                    <h3>Elegancia Pastel</h3>
+                    <p>Diseño sofisticado y rendimiento excepcional.</p>
+                    <p class="price">$799.50</p>
+                    <button>Ver Detalles</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="ofertas">
+            <h2>¡Ofertas

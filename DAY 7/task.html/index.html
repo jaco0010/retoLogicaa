@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasks</title>
+    <style>
+        del {
+            background-color: rgb(255, 18, 18, 0.564);
+
+
+        }
+
+        ins {
+            background-color: rgb(56, 155, 56, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+    <h2>
+        Tasks
+    </h2>
+    <ol id="taskList">
+        <li>wake up</li>
+    </ol>
+    <input type="text" id="task">
+    <button id="add_task_button">Add Task</button>
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () { //document.addEventListener: Escucha eventos en todo el documento
+                                                                    // "DOMContentLoaded": Espera a que el HTML se cargue completamente
+                                                                    //function () {: Crea una función que se ejecuta cuando todo está cargado
+
+            const button = document.getElementById('add_task_button'); //Busca en el HTML el elemento con id="add_task_button" (el botón)
+                                                                        //Lo guarda en la variable button
+                                                                        //Ahora puedes usar button para manipular ese botón
+
+            const input = document.getElementById('task'); //Busca el elemento con id="task" (el input donde escribes)
+                                                            //Lo guarda en la variable input
+                                                            //Ahora puedes leer lo que el usuario escribió con input.value
+
+            const list = document.getElementById('taskList'); //Busca el elemento con id="taskList" (el <ol>)
+                                                                //Lo guarda en la variable list
+                                                                //Ahora puedes agregar cosas a esta lista
+
+
+
+            button.addEventListener('click', function () { //Escucha cuando el usuario hace click en el botón
+                                                            //Cuando hay click, ejecuta la función que está adentro
+                                                            //Todo el código siguiente se ejecuta cada vez que hay click
+
+
+                const newTaskText = input.value.trim(); //input.value: Lee lo que el usuario escribió en el input
+                                                          //  .trim(): Quita espacios al inicio y al final
+                                                           // Guarda el resultado en newTaskText
+                                                            //Ejemplo: si escribes "  hacer tarea  " → se convierte en "hacer tarea"
+
+
+                if (newTaskText === '') { 
+
+                    alert('Please enter a task');
+
+                    return; 
+                }    //Verifica si newTaskText está vacío
+                     // Si está vacío:
+                     //alert(): Muestra un mensaje de alerta
+                     //return: Sale de la función, no ejecuta nada más
+                     // Por qué: Previene agregar tareas vacías
+
+
+
+                const existingItems = list.getElementsByTagName('li'); //.getElementsByTagName('li'): Busca TODOS los <li> que están dentro de list
+                                                                       // Los guarda en existingItems
+                                                                        //Es una colección (lista) de todos los items que ya existen
+                                                                        //Se actualiza automáticamente si agregas o quitas elementos
+
+
+                if (existingItems.length > 0) { //.length: Cuenta cuántos <li> hay
+                                                   // > 0: Verifica si hay al menos uno
+                                                   // Si hay items, ejecuta el código de adentro
+                                                   // Si la lista está vacía, se salta esto
+
+
+
+                    const lastItem = existingItems[existingItems.length - 1]; //existingItems.length - 1: Calcula el índice del último elemento
+                                                                               // Si hay 3 items: índices son 0, 1, 2 → el último es 3 - 1 = 2
+                                                                                //existingItems[...]: Obtiene el elemento en esa posición
+                                                                                //Guarda el último <li> en lastItem
+
+
+                    if (!lastItem.querySelector('del')) { //.querySelector('del'): Busca si hay un <del> dentro del lastItem
+                                                           // !: El signo de exclamación significa "NO"
+                                                           //Si NO hay un <del> (es decir, el item todavía no fue tachado), ejecuta el código
+                                                           //Por qué: Evita tachar algo que ya está tachado
+
+                        const text = lastItem.textContent; //.textContent: Lee el texto que está dentro del lastItem
+                                                          //  Lo guarda en la variable text
+                                                           // Ejemplo: si el <li> contiene "wake up", text será "wake up"
+
+                        lastItem.innerHTML = '<del>' + text + '</del>'; //.innerHTML: Cambia el contenido HTML del elemento
+                                                                         // '<del>' + text + '</del>': Crea el texto con etiquetas <del> alrededor
+                                                                          //  Si text es "wake up" → crea "<del>wake up</del>"
+                                                                          //  Reemplaza el contenido del lastItem con este nuevo HTML
+                                                                           // Ahora el item aparece tachado y rojo (por el CSS)
+                    } //Cierra el if (!lastItem.querySelector('del'))
+                } //Cierra el if (existingItems.length > 0)
+
+                const li = document.createElement('li'); //Crea un nuevo elemento <li> en la memoria
+                                                           // Lo guarda en la variable li
+                                                            //Todavía NO está visible en la página
+
+
+                li.innerHTML = '<ins>' + newTaskText + '</ins>'; //.innerHTML: Define el contenido HTML del nuevo <li>
+                    // Crea el texto con etiquetas <ins> alrededor
+                     // Si escribiste "hacer tarea" → crea "<ins>hacer tarea</ins>"
+                     //Ahora el nuevo <li> contiene el texto con <ins>, aparecerá verde (por el CSS)
+
+                list.appendChild(li); //.appendChild(): Agrega el nuevo <li> al final de la lista
+                                       // Ahora SÍ se ve en la página
+                                       // El nuevo item aparece como el último de la lista
+
+                input.value = ''; //Limpia el input, lo deja vacío
+                                   // Borra lo que el usuario escribió
+                                   // Así puede escribir otra tarea fácilmente
+
+                input.focus(); //.focus(): Pone el cursor en el input
+                                    // El usuario no necesita hacer click otra vez
+                                    //Puede escribir inmediatamente la siguiente tarea
+
+            }); //Cierra la función del addEventListener('click')
+            
+        });// Cierra la función del addEventListener("DOMContentLoaded")
+    </script>
+</body>
+
+</html>
